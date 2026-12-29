@@ -1,0 +1,9 @@
+ID,Name,Department,Age,Salary,Joining_Date,Gender
+1,Asha,Sales,28,40000,2021-03-02,F
+2,Rafi,Sales,,52000,2019-04-15,M
+3,Nila,IT,35,75000,2016-05-10,F
+4,Tanvir,IT,30,60000,2020-08-19,M
+5,Mira,HR,29,45000,2022-03-20,F
+6,Arif,HR,38,55000,2015-04-11,M
+7,Lina,Sales,31,,2020-09-12,F
+8,Iman,IT,25,50000,2024-02-05,M
